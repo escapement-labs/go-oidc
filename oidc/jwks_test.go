@@ -1,3 +1,5 @@
+// Modified by Escapement Labs, Inc. in December 2026: applies coreos/go-oidc#506.
+
 package oidc
 
 import (
