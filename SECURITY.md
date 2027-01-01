@@ -1,5 +1,16 @@
 # Security Policy
 
+This repository is the Escapement Labs copy of
+[coreos/go-oidc](https://github.com/coreos/go-oidc). Report a vulnerability in
+the library itself to its authors, as their policy below says.
+
+If you find a security vulnerability in an Escapement Labs system or in the
+Detent software, tell us. Send an email to <security@escapement.dev>. Our policy
+tells you how to report it and what we do when you report it:
+<https://escapement.dev/security/>
+
+The rest of this file is the policy of coreos/go-oidc, unchanged.
+
 This document defines the security policy for go-oidc.
 
 ## Supported versions
